@@ -20,4 +20,10 @@ cask "chatframe" do
   zap trash: [
     "~/Library/Application Support/ChatFrame",
   ]
+
+  caveats <<~EOS
+    ChatFrame is an unsigned open-source build.
+    On first launch, clear the macOS quarantine attribute:
+      xattr -dr com.apple.quarantine /Applications/ChatFrame.app
+  EOS
 end
