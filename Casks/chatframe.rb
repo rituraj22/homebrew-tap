@@ -1,6 +1,6 @@
 cask "chatframe" do
-  version "1.3.2"
-  sha256 "7b4c56baa273b307ebfb307845a4cd5538c6b5362aab90330c70dd2011300d72"
+  version "1.3.3"
+  sha256 "9d93a087a0f4311837112a52d2cf1481273d63a182837214fa66d2ee1b698254"
 
   url "https://github.com/rituraj22/ChatFrame/releases/download/v#{version}/ChatFrame-macOS-arm64.zip"
   name "ChatFrame"
